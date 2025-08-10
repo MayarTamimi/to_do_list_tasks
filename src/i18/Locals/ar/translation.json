@@ -1,0 +1,42 @@
+{
+  "createTask": "إنشاء مهمة",
+  "taskTitle": "عنوان المهمة",
+  "description": "الوصف",
+  "status": "الحالة",
+  "selectStatus": "-- اختر الحالة --",
+  "doIt": "افعلها",
+  "inProgress": "قيد التنفيذ",
+  "done": "تمت",
+  "create": "إنشاء",
+  "createNewTask": "إنشاء مهمة جديدة",
+  "searchPlaceholder": "بحث...",
+  "table": "جدول",
+  "grid": "شبكة",
+  "createStatus": "إنشاء حالة جديدة",
+  "enterStatusTitle": "أدخل عنوان الحالة",
+  "createStatusBtn": "إنشاء حالة",
+  "title": "العنوان",
+  "statusCount": "{{count}}",
+  "previous": "السابق",
+  "next": "التالي",
+  "of": "من",
+  "profile": "الملف الشخصي",
+  "exit": "تسجيل الخروج",
+  "search": "بحث...",
+  "status": "الحالة",
+  "createStatus": "انشاء حالة",
+  "statusList": {
+    "Do it": "افعلها",
+    "In Progress": "قيد التنفيذ",
+    "Done": "تمت"
+  },
+  "Table": "جدول",
+  "Grid": "شبكة",
+  "Create New Task": "انشاء مهمة جديدة",
+  "taskSettings": {
+    "changeTo": "تغيير إلى",
+    "edit": "تعديل",
+    "delete": "حذف"
+  }
+
+}

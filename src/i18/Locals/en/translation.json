@@ -1,0 +1,46 @@
+{
+  "createTask": "Create Task",
+  "taskTitle": "Task Title",
+  "description": "Description",
+  "status": "Status",
+  "selectStatus": "-- Select status --",
+  "doIt": "Do it",
+  "inProgress": "In Progress",
+  "done": "Done",
+  "create": "Create",
+  "createNewTask": "Create New Task",
+  "searchPlaceholder": "Search...",
+  "table": "Table",
+  "grid": "Grid",
+  "createStatus": "Create a new status",
+  "enterStatusTitle": "Enter status title",
+  "createStatusBtn": "Create Status",
+  "title": "Title",
+  "statusCount": "{{count}}",
+  "previous": "Previous",
+  "next": "Next",
+  "of": "of",
+  "profile": "Profile",
+  "exit": "Exit",
+  "search": "Search...",
+  "status": "Status",
+  "createStatus": "Create status",
+  "statusList": {
+    "Do it": "Do it",
+    "In Progress": "In Progress",
+    "Done": "Done"
+  },
+  "Table": "Table",
+  "Grid": "Grid",
+  "Table view": "Table view",
+  "Grid view": "Grid view",
+  "Create New Task": "Create New Task",
+   "taskSettings": {
+    "changeTo": "Change To",
+    "edit": "Edit",
+    "delete": "Delete"
+  }
+
+
+
+}
